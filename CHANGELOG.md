@@ -1,3 +1,8 @@
+## 1.0.62
+
+* Updated map file with new versions:
+  - Dart 3.14.2 -> Flutter 3.50.2
+
 ## 1.0.61
 
 * Updated map file with new versions:
